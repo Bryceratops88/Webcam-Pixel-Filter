@@ -23,6 +23,7 @@ function setup() {
 
 function windowResized() {
   resizeCanvas(windowWidth, windowHeight);
+  noStroke();
 }
 
 function draw() {
